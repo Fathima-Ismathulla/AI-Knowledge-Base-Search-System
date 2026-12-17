@@ -1,0 +1,5 @@
+Data Visualization
+
+Category: General
+
+Data visualization presents information through charts, graphs, and dashboards to make data easier to understand.

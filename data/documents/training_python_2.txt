@@ -1,0 +1,5 @@
+Python Training
+
+Category: Training
+
+Python training introduces programming fundamentals, variables, data types, functions, loops, and object-oriented programming.

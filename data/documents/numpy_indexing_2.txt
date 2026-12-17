@@ -1,0 +1,5 @@
+NumPy Array Indexing
+
+Category: NumPy
+
+NumPy indexing accesses individual elements of arrays. Slicing selects portions of arrays using start, stop, and step values.

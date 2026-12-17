@@ -1,0 +1,5 @@
+Python Conditional Statements
+
+Category: Python
+
+Conditional statements control program flow. Python uses if, elif, and else to execute code based on conditions.

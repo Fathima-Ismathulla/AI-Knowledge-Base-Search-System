@@ -1,0 +1,5 @@
+Python Variables
+
+Category: Python
+
+Variables store data values in Python. Python supports integers, floats, strings, and boolean values. Variables are created when values are assigned using the equals operator.

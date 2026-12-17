@@ -1,0 +1,5 @@
+NumPy Mathematical Operations
+
+Category: NumPy
+
+NumPy supports addition, subtraction, multiplication, division, and other mathematical operations on arrays.

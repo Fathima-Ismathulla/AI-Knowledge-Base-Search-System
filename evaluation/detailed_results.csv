@@ -1,0 +1,21 @@
+Test_No,Query,Expected_Document,Retrieved_Top5,Similarity_Scores,Top1_Similarity,Top1_Status,Top5_Status
+1,What is Python used for?,python_basics.txt,python_basics.txt | training_python_1.txt | training_python_2.txt | training_python_3.txt | python_functions_3.txt,76.94 | 57.54 | 57.54 | 57.54 | 57.11,76.94,PASS,PASS
+2,How can Python read and write files?,python_file_handling.txt,python_file_handling.txt | python_basics.txt,74.89 | 50.11,74.89,PASS,PASS
+3,What are Python data types?,python_datatypes_1.txt,python_datatypes_1.txt | python_datatypes_2.txt | python_datatypes_3.txt | python_variables_1.txt | python_variables_3.txt,87.59 | 87.59 | 87.59 | 62.08 | 62.08,87.59,PASS,PASS
+4,What is a Python function?,python_functions_1.txt,python_functions_1.txt | python_functions_2.txt | python_functions_3.txt | python_basics.txt | training_python_3.txt,81.97 | 81.97 | 81.97 | 58.42 | 52.54,81.97,PASS,PASS
+5,What is Machine Learning?,machine_learning.txt,machine_learning.txt | training_ml_1.txt | training_ml_2.txt | training_ml_3.txt | ai_basics_1.txt,72.99 | 59.97 | 59.97 | 59.97 | 56.73,72.99,PASS,PASS
+6,What are the three main types of Machine Learning?,machine_learning.txt,machine_learning.txt | training_ml_1.txt | training_ml_2.txt | training_ml_3.txt,67.46 | 55.06 | 55.06 | 55.06,67.46,PASS,PASS
+7,What is overfitting in Machine Learning?,ml_overfitting_1.txt,ml_overfitting_1.txt | ml_overfitting_2.txt | ml_overfitting_3.txt,69.87 | 69.87 | 69.87,69.87,PASS,PASS
+8,How can overfitting be reduced?,ml_overfitting_1.txt,ml_overfitting_1.txt | ml_overfitting_2.txt | ml_overfitting_3.txt,60.98 | 60.98 | 60.98,60.98,PASS,PASS
+9,What is NumPy used for?,numpy_basics.txt,numpy_basics.txt | numpy_arrays_1.txt | numpy_arrays_2.txt | numpy_arrays_3.txt | numpy_math_3.txt,69.58 | 61.82 | 61.82 | 61.82 | 57.01,69.58,PASS,PASS
+10,What is a NumPy array?,numpy_arrays_1.txt,numpy_arrays_1.txt | numpy_arrays_2.txt | numpy_arrays_3.txt | numpy_basics.txt | numpy_math_2.txt,83.86 | 83.86 | 83.86 | 79.25 | 66.99,83.86,PASS,PASS
+11,What is a DataFrame in Pandas?,pandas_dataframe_1.txt,pandas_dataframe_1.txt | pandas_dataframe_2.txt | pandas_dataframe_3.txt | pandas_basics.txt | pandas_series_1.txt,78.38 | 78.38 | 78.38 | 73.18 | 60.92,78.38,PASS,PASS
+12,How can Pandas read a CSV file?,pandas_csv_1.txt,pandas_csv_1.txt | pandas_csv_2.txt | pandas_csv_3.txt | pandas_basics.txt | pandas_dataframe_1.txt,79.34 | 79.34 | 79.34 | 69.92 | 55.04,79.34,PASS,PASS
+13,How should employees protect confidential information?,policy_security_1.txt,policy_security_1.txt | policy_security_2.txt | policy_security_3.txt | company_policies.txt,63.52 | 63.52 | 63.52 | 61.8,63.52,PASS,PASS
+14,What are the basic workplace security rules?,company_policies.txt,company_policies.txt | policy_safety_1.txt | policy_safety_2.txt | policy_safety_3.txt | policy_security_2.txt,64.98 | 55.45 | 55.45 | 55.45 | 53.13,64.98,PASS,PASS
+15,What subjects are included in the employee training program?,training_information.txt,training_information.txt,58.72,58.72,PASS,PASS
+16,Why is employee training important?,training_information.txt,training_information.txt,62.38,62.38,PASS,PASS
+17,What is data science?,data_science_1.txt,data_science_1.txt | data_science_2.txt | data_science_3.txt | training_data_2.txt | training_data_3.txt,69.37 | 69.37 | 69.37 | 51.16 | 51.16,69.37,PASS,PASS
+18,What is data visualization?,data_visualization_1.txt,data_visualization_1.txt | data_visualization_2.txt | data_visualization_3.txt,81.56 | 81.56 | 81.56,81.56,PASS,PASS
+19,What is cloud computing?,cloud_computing_1.txt,cloud_computing_1.txt | cloud_computing_2.txt | cloud_computing_3.txt,73.35 | 73.35 | 73.35,73.35,PASS,PASS
+20,What is a database?,database_basics_1.txt,database_basics_1.txt | database_basics_2.txt | database_basics_3.txt,73.63 | 73.63 | 73.63,73.63,PASS,PASS

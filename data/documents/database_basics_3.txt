@@ -1,0 +1,5 @@
+Database Basics
+
+Category: General
+
+A database stores and organizes information. SQL is commonly used to create, retrieve, update, and delete database records.

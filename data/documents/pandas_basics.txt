@@ -1,0 +1,30 @@
+
+Pandas Basics
+
+Pandas is a popular Python library used for data analysis and data manipulation.
+
+Pandas provides two main data structures: Series and DataFrame.
+
+A Series is a one-dimensional labeled array.
+
+A DataFrame is a two-dimensional table containing rows and columns.
+
+The pandas.read_csv() function reads CSV files.
+
+The pandas.read_excel() function reads Excel files.
+
+The head() function displays the first five rows of a DataFrame by default.
+
+The tail() function displays the last five rows of a DataFrame.
+
+The info() function provides information about columns and data types.
+
+The describe() function generates statistical summaries.
+
+The dropna() function removes missing values.
+
+The fillna() function replaces missing values.
+
+The groupby() function groups data based on one or more columns.
+
+Pandas is widely used in data cleaning, data analysis, data visualization, and machine learning.

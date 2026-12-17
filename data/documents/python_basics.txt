@@ -1,0 +1,9 @@
+
+Python Programming Basics
+
+Python is a high-level programming language.
+Python is widely used in Artificial Intelligence and Machine Learning.
+Python supports object-oriented programming.
+Python has libraries such as NumPy, Pandas, TensorFlow and Scikit-learn.
+Python is commonly used for data analysis, automation and web development.
+Machine Learning is a field of Artificial Intelligence.

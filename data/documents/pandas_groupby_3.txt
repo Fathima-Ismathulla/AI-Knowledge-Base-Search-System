@@ -1,0 +1,5 @@
+Pandas GroupBy
+
+Category: Pandas
+
+The groupby function splits data into groups and performs calculations such as sum, mean, and count.

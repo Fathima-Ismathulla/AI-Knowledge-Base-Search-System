@@ -1,0 +1,5 @@
+NumPy Reshape
+
+Category: NumPy
+
+The NumPy reshape function changes the dimensions of an array without changing its data.

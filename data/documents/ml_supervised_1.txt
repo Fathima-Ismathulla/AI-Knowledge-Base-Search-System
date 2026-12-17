@@ -1,0 +1,5 @@
+Supervised Learning
+
+Category: AI_ML
+
+Supervised learning trains machine learning models using labeled datasets. Classification and regression are common supervised learning tasks.

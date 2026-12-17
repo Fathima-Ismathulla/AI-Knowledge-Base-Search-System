@@ -1,0 +1,5 @@
+NumPy Statistics
+
+Category: NumPy
+
+NumPy provides statistical functions such as mean, median, standard deviation, minimum, and maximum.

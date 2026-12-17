@@ -1,0 +1,5 @@
+Data Analysis Training
+
+Category: Training
+
+Data analysis training covers data cleaning, NumPy, Pandas, data visualization, and statistical analysis.

@@ -1,0 +1,5 @@
+Machine Learning Training
+
+Category: Training
+
+Machine learning training introduces supervised learning, unsupervised learning, model training, and model evaluation.

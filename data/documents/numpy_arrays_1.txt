@@ -1,0 +1,5 @@
+NumPy Arrays
+
+Category: NumPy
+
+NumPy arrays are multidimensional data structures used for numerical computing. They support efficient mathematical operations.

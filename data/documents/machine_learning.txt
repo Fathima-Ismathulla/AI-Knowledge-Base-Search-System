@@ -1,0 +1,18 @@
+
+Machine Learning Basics
+
+Machine Learning is a branch of Artificial Intelligence.
+
+It enables computers to learn from data without being explicitly programmed.
+
+Machine Learning algorithms identify patterns in datasets and use those patterns to make predictions.
+
+The three main types of Machine Learning are Supervised Learning, Unsupervised Learning, and Reinforcement Learning.
+
+Supervised Learning uses labeled data for training.
+
+Unsupervised Learning finds hidden patterns in unlabeled data.
+
+Reinforcement Learning learns through rewards and penalties.
+
+Machine Learning is used in healthcare, banking, education, recommendation systems, and fraud detection.

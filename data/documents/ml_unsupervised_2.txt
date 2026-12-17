@@ -1,0 +1,5 @@
+Unsupervised Learning
+
+Category: AI_ML
+
+Unsupervised learning discovers hidden patterns in unlabeled datasets. Clustering and dimensionality reduction are common techniques.

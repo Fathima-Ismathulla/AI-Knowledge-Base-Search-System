@@ -1,0 +1,36 @@
+
+AI KNOWLEDGE BASE – 20 TEST QUERIES
+
+**Python**
+1. What is Python used for?
+2. How can Python read and write files?
+3. What are Python data types?
+4. What is a Python function?
+
+**Machine Learning**
+5. What is Machine Learning?
+6. What are the three main types of Machine Learning?
+7. What is overfitting in Machine Learning?
+8. How can overfitting be reduced?
+
+**NumPy**
+9. What is NumPy used for?
+10. What is a NumPy array?
+
+**Pandas**
+11. What is a DataFrame in Pandas?
+12. How can Pandas read a CSV file?
+
+**Company Policies**
+13. How should employees protect confidential information?
+14. What are the basic workplace security rules?
+
+**Training**
+15. What subjects are included in the employee training program?
+16. Why is employee training important?
+
+**General**
+17. What is data science?
+18. What is data visualization?
+19. What is cloud computing?
+20. What is a database?

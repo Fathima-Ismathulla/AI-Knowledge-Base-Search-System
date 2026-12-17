@@ -1,0 +1,5 @@
+Artificial Intelligence Basics
+
+Category: AI_ML
+
+Artificial Intelligence enables machines to perform tasks that normally require human intelligence. AI applications include speech recognition, image processing, and decision making.

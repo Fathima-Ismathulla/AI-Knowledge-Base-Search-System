@@ -1,0 +1,22 @@
+
+Test_No,Query,Expected_Document,Retrieved_Document,Category,Similarity,Status
+1,What is Python used for?,python_basics.txt,python_basics.txt,Python,76.94,PASS
+2,How can Python read and write files?,python_file_handling.txt,python_file_handling.txt,Python,74.89,PASS
+3,What are Python data types?,python_datatypes_1.txt,python_datatypes_1.txt,Python,87.59,PASS
+4,What is a Python function?,python_functions_1.txt,python_functions_1.txt,Python,81.97,PASS
+5,What is Machine Learning?,machine_learning.txt,machine_learning.txt,AI/ML,72.99,PASS
+6,What are the three main types of Machine Learning?,machine_learning.txt,machine_learning.txt,AI/ML,67.46,PASS
+7,What is overfitting in Machine Learning?,ml_overfitting_1.txt,ml_overfitting_1.txt,AI/ML,69.87,PASS
+8,How can overfitting be reduced?,ml_overfitting_1.txt,ml_overfitting_1.txt,AI/ML,60.98,PASS
+9,What is NumPy used for?,numpy_basics.txt,numpy_basics.txt,NumPy,69.58,PASS
+10,What is a NumPy array?,numpy_arrays_1.txt,numpy_arrays_1.txt,NumPy,83.86,PASS
+11,What is a DataFrame in Pandas?,pandas_dataframe_1.txt,pandas_dataframe_1.txt,Pandas,78.38,PASS
+12,How can Pandas read a CSV file?,pandas_csv_1.txt,pandas_csv_1.txt,Pandas,79.34,PASS
+13,How should employees protect confidential information?,policy_security_1.txt,policy_security_1.txt,Company Policies,63.52,PASS
+14,What are the basic workplace security rules?,company_policies.txt,company_policies.txt,Company Policies,64.98,PASS
+15,What subjects are included in the employee training program?,training_information.txt,training_information.txt,Training Information,58.72,PASS
+16,Why is employee training important?,training_information.txt,training_information.txt,Training Information,62.38,PASS
+17,What is data science?,data_science_1.txt,data_science_1.txt,General,69.37,PASS
+18,What is data visualization?,data_visualization_1.txt,data_visualization_1.txt,General,81.56,PASS
+19,What is cloud computing?,cloud_computing_1.txt,cloud_computing_1.txt,General,73.35,PASS
+20,What is a database?,database_basics_1.txt,database_basics_1.txt,General,73.63,PASS

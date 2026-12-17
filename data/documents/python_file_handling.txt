@@ -1,0 +1,28 @@
+
+Python File Handling
+
+Python supports reading from and writing to files using the built-in open() function.
+
+The open() function accepts a file name and a mode.
+
+Common file modes:
+- r: Read an existing file.
+- w: Write to a file, replacing existing content.
+- a: Append content to an existing file.
+- x: Create a new file.
+
+The read() method reads the contents of a file.
+The readline() method reads one line.
+The write() method writes text into a file.
+
+The with statement is recommended because it automatically closes the file after processing.
+
+Example:
+
+with open("example.txt", "r") as file:
+    content = file.read()
+
+with open("example.txt", "w") as file:
+    file.write("Hello Python")
+
+Python file handling is useful for storing, reading, and managing data.

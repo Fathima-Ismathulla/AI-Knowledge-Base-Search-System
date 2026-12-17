@@ -1,0 +1,22 @@
+
+NumPy Basics
+
+NumPy stands for Numerical Python.
+
+NumPy is a powerful Python library used for numerical computing.
+
+It provides support for multidimensional arrays and matrices.
+
+NumPy arrays are faster and more memory efficient than standard Python lists.
+
+NumPy supports mathematical operations such as addition, subtraction, multiplication, division, and statistical calculations.
+
+NumPy is widely used in data science, machine learning, scientific computing, and data analysis.
+
+The numpy.array() function creates a NumPy array.
+
+The numpy.mean() function calculates the average value.
+
+The numpy.sum() function calculates the sum of array elements.
+
+The numpy.reshape() function changes the shape of an array.

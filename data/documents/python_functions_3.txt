@@ -1,0 +1,5 @@
+Python Functions
+
+Category: Python
+
+Functions are reusable blocks of Python code. Functions are defined using the def keyword. They can accept parameters and return results.

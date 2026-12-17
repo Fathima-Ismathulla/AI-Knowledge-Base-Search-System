@@ -1,0 +1,5 @@
+Pandas DataFrame
+
+Category: Pandas
+
+A Pandas DataFrame is a two-dimensional data structure with rows and columns. It is widely used for data analysis.

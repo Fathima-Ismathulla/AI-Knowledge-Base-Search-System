@@ -1,0 +1,5 @@
+Python Data Types
+
+Category: Python
+
+Python has built-in data types including int, float, str, bool, list, tuple, set, and dictionary. Each data type stores and manages information differently.

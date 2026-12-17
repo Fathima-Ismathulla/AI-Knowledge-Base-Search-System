@@ -1,0 +1,5 @@
+Model Evaluation
+
+Category: AI_ML
+
+Model evaluation measures machine learning performance. Accuracy, precision, recall, F1 score, and confusion matrices are common evaluation methods.

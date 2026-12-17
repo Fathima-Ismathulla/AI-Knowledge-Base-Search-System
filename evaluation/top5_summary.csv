@@ -1,0 +1,8 @@
+Metric,Value
+Total Tests,20.0
+Top-1 Passed,20.0
+Top-5 Passed,20.0
+Top-1 Accuracy,100.0
+Top-5 Accuracy,100.0
+Average Top-1 Similarity,72.57
+Average Retrieved Similarity,67.61

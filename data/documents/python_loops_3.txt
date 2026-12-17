@@ -1,0 +1,5 @@
+Python Loops
+
+Category: Python
+
+Python supports for loops and while loops. Loops execute a block of code repeatedly. The break and continue statements control loop execution.

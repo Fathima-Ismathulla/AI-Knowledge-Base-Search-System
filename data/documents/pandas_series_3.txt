@@ -1,0 +1,5 @@
+Pandas Series
+
+Category: Pandas
+
+A Pandas Series is a one-dimensional labeled array capable of storing different data types.
